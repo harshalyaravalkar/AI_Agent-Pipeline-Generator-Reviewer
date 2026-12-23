@@ -136,7 +136,7 @@ http://127.0.0.1:7860
 
 ## Project Structure
 .
-├── app.py
-├── requirements.txt
-├── README.md
-├── .env (optional)
+  ─ app.py
+  ─ requirements.txt
+  ─ README.md
+  ─ .env (optional)
